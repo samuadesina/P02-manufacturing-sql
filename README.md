@@ -1,37 +1,72 @@
-# P02 ⭐⭐ — Manufacturing SQL
-## The Darko Method 2026 | Student Project
+# 🏭 Manufacturing SQL Analysis
+> **Data Analyst Portfolio**
 
 ---
 
-## Your Brief
+## 📌 Project Overview
 
-**Company:** PrecisionCraft Industries
-**Your role:** Data Analyst
+This project simulates a real-world analytics task for **PrecisionCraft Industries**. As part of an internal data engineering workflow, this repository contains the SQL logic and Python automation required to extract, transform, and prepare operational data for downstream machine learning modeling.
 
-PrecisionCraft runs 4 manufacturing plants. The Operations Director needs a raw data
-extract combining production run records, quality check results, and equipment
-maintenance logs so the data science team can begin building a defect prediction model.
-
-Your job is to connect to the Supabase database, write SQL queries against the
-`manufacturing` schema, and produce `raw-data.csv`.
-
-**Schema:** `manufacturing`
-**Key tables:** `production_runs`, `quality_checks`, `equipment`, `plants`, `products`
-
-**Deliverable:** `data/raw-data.csv` — joined production and quality data,
-ready for Module 05 ETL.
+My responsibility was to design complex SQL queries connecting production, quality, and equipment logs, and automate the generation of a raw dataset ready for ETL pipelines.
 
 ---
 
-## Success Criteria
+## 🏢 Business Context
 
-- [ ] All five tables queried individually in DBeaver
-- [ ] Aggregation queries show defect rates and efficiency by plant and shift
-- [ ] Join query combines production runs with quality check results
-- [ ] At least one CTE or window function ranks production runs by efficiency within each plant
-- [ ] `python run.py` saves `raw-data.csv`
-- [ ] Project pushed to GitHub
+- **Company:** PrecisionCraft Industries
+- **Department:** Operations & Data Science
+- **Goal:** Provide a consolidated dataset combining production runs, quality checks, and equipment maintenance logs to support a defect prediction model.
+- **Environment:** Supabase (PostgreSQL) hosted database.
 
 ---
 
-> Build your project from scratch using the teaching project as your reference.
+## 🎯 Success Criteria Met
+
+- [x] All five core tables queried individually for validation.
+- [x] Aggregation queries calculated defect rates and efficiency by plant/shift.
+- [x] Complex JOIN query combined production runs with quality check results.
+- [x] Implemented **CTEs** and **Window Functions** to rank production runs by efficiency within each plant.
+- [x] Automated export via `python run.py` to generate `data/raw-data.csv`.
+- [x] Code structured, documented, and pushed to GitHub.
+
+---
+
+## 🗂️ Database Schema
+
+All queries target the `manufacturing` schema within the Supabase environment.
+
+| Table | Description |
+| :--- | :--- |
+| `plants` | Location and capacity metadata |
+| `products` | Product SKU information |
+| `equipment` | Machine status and maintenance logs |
+| `production_runs` | Batch records including efficiency metrics |
+| `quality_checks` | Inspection results and defect flags |
+
+---
+
+## 🛠️ Tech Stack
+
+| Category | Tools |
+| :--- | :--- |
+| **Language** | Python 3.x, SQL |
+| **Database** | Supabase (PostgreSQL) |
+| **Client** | DBeaver / VS Code Terminal |
+| **Automation** | Python `pandas`, `sqlalchemy` (or similar) |
+| **Export** | CSV Format |
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Python installed on your local machine
+- A valid `.env` file configured with your **Supabase Connection String**
+- Dependencies listed in `requirements.txt`
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/samuadesina/P02-manufacturing-sql/blob/main/README.md.git
+   cd MANUFACTURING-SQL
